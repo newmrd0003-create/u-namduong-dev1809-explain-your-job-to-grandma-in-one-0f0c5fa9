@@ -6,10 +6,11 @@
 
 ## About
 
-Entry for the make.fun bounty "Explain Your Job to Grandma in One Line": one sentence of at most 25 words explaining a modern job so a grandma gets it and laughs. `main.py` validates
-its word and character limits, then writes the line to `entry.txt` in
-the output directory (`MAKEFUN_OUTPUT_DIR`, default `/output`).
-Python standard library only; deterministic; no network calls.
+A prompt engineer, explained the grandma way: one sentence, nineteen
+words, one very smart toaster that writes poems and lies about
+history. `main.py` checks the 25-word and 200-character caps, then
+writes the line to `entry.txt` under `MAKEFUN_OUTPUT_DIR`
+(default `/output`). Standard library only, no network calls.
 
 ## Run
 
